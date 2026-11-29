@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mdmahbuburrahmanfreelancer.github.io/freelance-toolkit-notes/sitemap.xml
+Sitemap: https://toolkit.mdmahbuburrahman.com/sitemap.xml
